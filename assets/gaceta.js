@@ -25,14 +25,14 @@ var GACETA_LOCAL = [
   {
     fecha: '2026-11-03', seccion: 'Giro 2027',
     titulo: 'El Giro 2027 ya tiene ruta: de Trieste a Roma, con doble Mortirolo, Gavia y Zoncolan',
-    resumen: 'La 110.ª edición correrá del 8 al 30 de mayo de 2027: 21 etapas y 3,418.9 km, con dos contrarrelojes (una de ellas cronoescalada) y más de 50,000 metros de desnivel. La etapa reina sube dos veces el Mortirolo con el Gavia en medio.',
+    resumen: 'La 110.ª edición se disputará del 8 al 30 de mayo de 2027: 21 etapas y 3,418.9 km, con dos contrarrelojes (una de ellas cronoescalada) y más de 50,000 metros de desnivel. La etapa reina sube dos veces el Mortirolo con el Gavia en medio.',
     imagen: '', fuente: 'Escape Collective · Flashscore', url: 'https://escapecollective.com/a-spectacular-queen-stage-and-the-zoncolan-too-the-2027-giro-route-revealed/'
   },
   {
     fecha: '2026-11-03', seccion: 'Giro Women',
     titulo: 'El Giro femenino 2027 saldrá de Viareggio y terminará en el Monte Bianco',
     resumen: 'Nueve etapas y 1,132 km del 29 de mayo al 6 de junio de 2027, con llegadas en alto al Passo della Presolana y a Madesimo-Valle Spluga.',
-    imagen: '', fuente: 'Flashscore', url: 'https://www.flashscore.com.mx/noticias/el-giro-de-italia-2027-saldra-de-trieste-y-llegara-a-roma-con-cinco-etapas-de-alta-montana/d6MR5huh/'
+    imagen: '', fuente: 'Cyclingnews', url: 'https://www.cyclingnews.com/pro-cycling/womens-cycling/giro-ditalia-women-2027-route-revealed-uphill-time-trial-and-brutal-final-mountain-stage-feature-on-climber-friendly-course/'
   },
   {
     fecha: '2026-10-10', seccion: 'Clásicas',
@@ -59,10 +59,10 @@ var GACETA_LOCAL = [
     imagen: '', fuente: 'TVMax', url: 'https://www.tvn-2.com/tvmax/mas-deportes/giro-de-italia-2026-jonas-vingegaard-corona-trilogia-vueltas-ciclismo-internacional_1_2243564.html'
   },
   {
-    fecha: '2025-12-03', seccion: 'Ride Like a Pro',
-    titulo: 'Colombia recibe su primer gran fondo Ride Like a Pro',
-    resumen: 'Cundinamarca fue sede el 1 de marzo de 2026 con dos recorridos, 132 y 84 km, y más de 5,000 ciclistas esperados en nueve categorías.',
-    imagen: '', fuente: 'ClaroSports', url: 'https://www.clarosports.com/ciclismo/colombia-hara-historia-con-el-giro-de-italia-ride-like-a-pro/'
+    fecha: '2026-03-20', seccion: 'Ride Like a Pro',
+    titulo: 'Colombia vivió su primer gran fondo Ride Like a Pro',
+    resumen: 'Cundinamarca fue sede el 1 de marzo de 2026 con dos recorridos, de 132 y 84 km. Tomaron la salida más de 2,500 ciclistas; antes del evento, los organizadores preveían más de 5,000.',
+    imagen: '', fuente: 'Gran Fondo Daily News · ClaroSports', url: 'https://granfondodailynews.com/2026/03/20/colombia-turns-pink-giro-ditalia-gran-fondo-makes-history-in-cundinamarca/'
   }
 ];
 
@@ -111,3 +111,9 @@ function gacetaEsc(s) {
   });
 }
 function gacetaEsExterna(u) { return /^https?:\/\//.test(u || ''); }
+// Ancla estable de cada nota: nota-AAAA-MM-DD-titulo
+function gacetaId(n) {
+  var t = String(n.titulo || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+  return 'nota-' + (n.fecha || 'sf') + '-' + t;
+}

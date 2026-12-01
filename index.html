@@ -47,7 +47,9 @@
   .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin-top:24px;background:var(--line);border:2px solid var(--line);max-width:1000px}
   .facts div{background:rgba(0,0,0,.88);padding:20px 22px;display:flex;flex-direction:column;gap:6px}
   .facts small{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#bdbdc2}
-  .facts strong{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;white-space:nowrap}
+  .facts strong{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;line-height:1.05}
+  .facts .clock{white-space:nowrap}
+  @media (max-width:520px){.facts div{padding:16px 14px}.facts strong{font-size:24px}.facts .clock{font-size:21px}}
   .clock{color:var(--pink-light);font-variant-numeric:tabular-nums}
   .clock i{font-style:normal;font-size:.6em;color:#bdbdc2;margin:0 6px 0 1px}
 
@@ -271,11 +273,11 @@
     <nav class="main" id="nav" aria-label="Principal">
       <a class="link" href="#experiencia">La experiencia</a>
       <a class="link" href="#distancias">Distancias</a>
-      <a class="link" href="#merchandising">Merchandising</a>
+      <a class="link" href="#merchandising">Kit oficial</a>
       <a class="link" href="historia.html">Historia</a>
       <a class="link" href="gaceta.html">La Gazzetta</a>
-      <a class="link" href="#dudas">Dudas</a>
-      <a class="btn" href="https://www.entusmarcas.com/" target="_blank" rel="noopener">Registrarme</a>
+      <a class="link" href="#dudas">Preguntas frecuentes</a>
+      <a class="btn" href="#distancias">Ver distancias</a>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"><span id="progBar"></span><em id="progKm">KM 0</em></div>
@@ -288,36 +290,36 @@
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="badge">Registro abierto</p>
-          <h1 class="display" aria-label="Rueda como pro. Asegura tu lugar."><span class="ln" aria-hidden="true"><span>Rueda</span></span><span class="ln" aria-hidden="true"><span>como <span class="pk">pro.</span></span></span><span class="ln" aria-hidden="true"><span>Asegura</span></span><span class="ln" aria-hidden="true"><span>tu lugar.</span></span></h1>
+          <p class="badge">Inscripciones próximamente</p>
+          <h1 class="display" aria-label="Rueda como pro en la Ciudad de México"><span class="ln" aria-hidden="true"><span>Rueda</span></span><span class="ln" aria-hidden="true"><span>como <span class="pk">pro</span></span></span><span class="ln" aria-hidden="true"><span>en la Ciudad</span></span><span class="ln" aria-hidden="true"><span>de México</span></span></h1>
           <p class="kicker">El espíritu del Giro. Tu propia historia.</p>
-          <p class="sub"><b>La grandeza del ciclismo mundial llega a México.</b><br>Una salida legendaria, kilómetros de desafío y una experiencia que va mucho más allá de cruzar una meta. Comparte la ruta, supera tus límites y vive la pasión del Giro d'Italia Ride Like a Pro.</p>
+          <p class="sub"><b>Llega la edición mexicana del Giro d'Italia Ride Like a Pro.</b><br>Elige entre el Medio Fondo de 60 km y el Gran Fondo de 120 km. Sal desde el Zócalo de la Ciudad de México y celebra tu llegada en GIROLAND.</p>
           <p class="tagline">Be the Maglia Rosa.</p>
           <div class="row">
-            <a class="btn btn-lg" href="https://www.entusmarcas.com/" target="_blank" rel="noopener">Quiero registrarme
+            <a class="btn btn-lg" href="#distancias">Ver distancias
               <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn-ghost" href="#dudas">Tengo dudas</a>
+            <a class="btn-ghost" href="#dudas">Preguntas frecuentes</a>
           </div>
-          <p class="note">Las inscripciones son a través de Entusmarcas, la boletera oficial del evento.</p>
+          <p class="note">Las inscripciones se abrirán en Entusmarcas, la boletera oficial del evento.</p>
         </div>
         <div class="hero-logo">
           <img src="brand/logo-oficial-blanco.png" width="900" height="632" alt="Giro d'Italia Ride Like a Pro Gran Fondo México">
         </div>
       </div>
       <div class="facts">
-        <div><small>Fecha</small><strong>25 abr 2027</strong></div>
+        <div><small>Fecha</small><strong>25 de abril de 2027</strong></div>
         <div><small>Salida</small><strong>Zócalo, CDMX</strong></div>
-        <div><small>Distancias</small><strong>60 · 120 km</strong></div>
-        <div><small>Faltan</small><strong class="clock" id="cuenta">—</strong></div>
+        <div><small>Distancias</small><strong>60 km · 120 km</strong></div>
+        <div><small>Faltan para el día del evento</small><strong class="clock" id="cuenta">—</strong></div>
       </div>
     </div>
   </section>
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>Be the Maglia Rosa</span><b></b><span>25 · 04 · 2027</span><b></b><span>Zócalo · CDMX</span><b></b><span>60 · 120 km</span><b></b><span>GIROLAND</span><b></b>
-      <span>Be the Maglia Rosa</span><b></b><span>25 · 04 · 2027</span><b></b><span>Zócalo · CDMX</span><b></b><span>60 · 120 km</span><b></b><span>GIROLAND</span><b></b>
+      <span>Be the Maglia Rosa</span><b></b><span>25 de abril de 2027</span><b></b><span>Zócalo · CDMX</span><b></b><span>60 km · 120 km</span><b></b><span>GIROLAND</span><b></b>
+      <span>Be the Maglia Rosa</span><b></b><span>25 de abril de 2027</span><b></b><span>Zócalo · CDMX</span><b></b><span>60 km · 120 km</span><b></b><span>GIROLAND</span><b></b>
     </div>
   </div>
 
@@ -326,12 +328,12 @@
       <div class="head" data-rv>
         <p class="eyebrow">Cómo registrarte</p>
         <h2 class="display">Tres pasos y estás en la salida.</h2>
-        <p class="lead">La inscripción se hace en Entusmarcas, la boletera oficial del evento.</p>
+        <p class="lead">Así funcionará la inscripción cuando se habilite en Entusmarcas, la boletera oficial del evento.</p>
       </div>
       <ol class="steps">
         <li data-rv><span class="n">01</span><h3>Elige tu reto</h3><p>Medio Fondo de 60 km o Gran Fondo de 120 km.</p></li>
-        <li data-rv><span class="n">02</span><h3>Inscríbete</h3><p>Da clic en «Quiero registrarme». Te llevamos a Entusmarcas para capturar tus datos y pagar.</p></li>
-        <li data-rv><span class="n">03</span><h3>Confirma y prepárate</h3><p>Recibes tu confirmación y, conforme se acerque la fecha, la ruta, los horarios y la entrega de kit.</p></li>
+        <li data-rv><span class="n">02</span><h3>Inscríbete</h3><p>Desde este sitio te llevaremos a Entusmarcas: completa tus datos y realiza el pago.</p></li>
+        <li data-rv><span class="n">03</span><h3>Confirma y prepárate</h3><p>Recibirás tu confirmación. Antes del evento te enviaremos la ruta, los horarios y los detalles para recoger tu kit.</p></li>
       </ol>
     </div>
   </section>
@@ -359,18 +361,18 @@
         <div class="stack" data-rv>
           <p class="eyebrow">GIROLAND</p>
           <h2 class="display">GIROLAND: aquí comienza la celebración.</h2>
-          <p class="lead">Al cruzar la línea de meta, la experiencia continúa en GIROLAND, el gran festival de Giro d'Italia Ride Like a Pro México.</p>
-          <p class="lead">Un espacio que celebra la cultura italiana y la pasión por el ciclismo, con gastronomía, música en vivo, exposición de grandes marcas, actividades para niños y la ceremonia de premiación.</p>
+          <p class="lead">Al cruzar la meta, la experiencia continúa en GIROLAND, la zona de hospitalidad oficial de Giro d'Italia Ride Like a Pro México, abierta a ciclistas y acompañantes.</p>
+          <p class="lead">Ahí encontrarás una feria gastronómica italiana, música en vivo, una zona de exposición de marcas, actividades infantiles, la ceremonia de premiación y el Piccolo Fondo.</p>
           <p class="lead" style="color:#fff">Ven a celebrar, descubrir y compartir. No necesitas subirte a una bicicleta para vivir la experiencia del Giro.</p>
         </div>
         <figure class="gl-wide" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2026/05/9QDUpGwDNOweJM0YquWi_310526-094203-1536x1024.jpg" alt="Llegada del Giro d'Italia con el público en las vallas" loading="lazy"><figcaption>GIROLAND · El festival del Giro</figcaption></figure>
       </div>
       <div class="gl-grid">
-        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/BCkAPoyiaYNB6KA5R3Uh_160525-065241.jpg" alt="Un ciclista comiendo pizza en la zona de hospitalidad del Giro" loading="lazy"><figcaption><b>Feria gastronómica italiana</b><span>Pasta, pizza y sabores de Italia para recuperar energía.</span></figcaption></figure>
-        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/mLLfyKwCx3HtEwGDtxyJ_070525-095132-1536x1024.jpg" alt="Concierto en un escenario del Giro d'Italia con público" loading="lazy"><figcaption><b>Música en vivo</b><span>Un escenario para celebrar con los que rodaron y los que vinieron a echar porras.</span></figcaption></figure>
-        <figure class="gl-tile" data-rv><img src="https://images.unsplash.com/photo-1778402566957-c21d77a67d0d?w=700&q=72&auto=format&fit=crop" alt="Asistentes recorriendo stands bajo una gran carpa" loading="lazy"><figcaption><b>Exposición de marcas</b><span>Bicis, equipo, nutrición y la tienda oficial del Giro.</span></figcaption></figure>
+        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/BCkAPoyiaYNB6KA5R3Uh_160525-065241.jpg" alt="Un ciclista comiendo pizza en la zona de hospitalidad del Giro" loading="lazy"><figcaption><b>Feria gastronómica italiana</b><span>Sabores de Italia para recuperar energía después de la ruta.</span></figcaption></figure>
+        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/mLLfyKwCx3HtEwGDtxyJ_070525-095132-1536x1024.jpg" alt="Concierto en un escenario del Giro d'Italia con público" loading="lazy"><figcaption><b>Música en vivo</b><span>Un escenario para celebrar con quienes rodaron y quienes vinieron a echar porras.</span></figcaption></figure>
+        <figure class="gl-tile" data-rv><img src="https://images.unsplash.com/photo-1778402566957-c21d77a67d0d?w=700&q=72&auto=format&fit=crop" alt="Asistentes recorriendo stands bajo una gran carpa" loading="lazy"><figcaption><b>Exposición de marcas</b><span>Bicicletas, equipo y accesorios de las marcas participantes.</span></figcaption></figure>
         <figure class="gl-tile" data-rv><img src="https://images.unsplash.com/photo-1636717944794-858fe2fea698?w=700&q=72&auto=format&fit=crop" alt="Niños con la cara pintada en un festival" loading="lazy"><figcaption><b>Actividades infantiles</b><span>Para que los más chicos también vivan su primera fiesta rosa.</span></figcaption></figure>
-        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/DDYw73IvppiXEbxSmM9t_160525-081245-1536x1024.jpg" alt="Ciclistas en el escenario junto al trofeo del Giro d'Italia" loading="lazy"><figcaption><b>Ceremonia de premiación</b><span>Podios, trofeos y el momento de celebrar a los mejores de cada categoría.</span></figcaption></figure>
+        <figure class="gl-tile" data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/DDYw73IvppiXEbxSmM9t_160525-081245-1536x1024.jpg" alt="Ciclistas en el escenario junto al trofeo del Giro d'Italia" loading="lazy"><figcaption><b>Ceremonia de premiación</b><span>El momento de subir al podio y reconocer a los ganadores.</span></figcaption></figure>
         <figure class="gl-tile" data-rv><img src="img/fb-salida.jpg" alt="Grupo de ciclistas reunidos junto a la carpa de Ride Like a Pro" loading="lazy"><figcaption><b>Piccolo Fondo</b><span>Una rodada recreativa dentro de GIROLAND para disfrutar el ambiente sin presión.</span></figcaption></figure>
       </div>
       <div class="split fest" style="align-items:start">
@@ -379,20 +381,20 @@
           <h2 class="display">Bienvenidos al festival del Giro.</h2>
         </div>
         <div class="stack" data-rv>
-          <p class="lead">La energía del ciclismo toma otra dimensión en GIROLAND. Música, gastronomía, entretenimiento, exhibiciones, marcas, experiencias y actividades para toda la familia.</p>
-          <p class="lead">Un gran punto de encuentro donde el deporte, el lifestyle y la pasión por la bicicleta se convierten en una celebración.</p>
+          <p class="lead">La energía del ciclismo no termina en la meta. GIROLAND reúne en un mismo lugar a quienes rodaron, a quienes vinieron a apoyarlos y a quienes quieren vivir el ambiente del Giro.</p>
+          <p class="lead">Un punto de encuentro donde el deporte, el estilo de vida ciclista y la pasión por la bicicleta se convierten en una celebración.</p>
           <p class="lead" style="color:#fff;font-weight:700">Aquí todos forman parte del Giro.</p>
         </div>
       </div>
       <ul class="pillars">
-        <li data-rv><small>01</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V3"/><path d="M4 4h14l-2 4 2 4H4"/></svg>The Finish Line</b><span>Cada llegada tiene una historia. Celebra tu desafío y conquista tu momento Giro.</span></li>
-        <li data-rv><small>02</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="6"/><path d="M8.5 9.5 6 2h4l2 5 2-5h4l-2.5 7.5"/></svg>Finisher Experience</b><span>Tu logro merece ser recordado. Llévate los recuerdos de una experiencia extraordinaria.</span></li>
-        <li data-rv><small>03</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-6 9 6v11H3z"/><path d="M9 20v-6h6v6"/></svg>Brand Village</b><span>Descubre las grandes marcas, la innovación y las últimas tendencias del ciclismo.</span></li>
-        <li data-rv><small>04</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>Recovery &amp; Wellness</b><span>Recupera energía, hidrátate y disfruta de un espacio dedicado a tu bienestar.</span></li>
-        <li data-rv><small>05</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M8 3v4M12 3v4M16 3v4"/></svg>Food &amp; Gastronomy</b><span>Sabores, encuentros y momentos para compartir alrededor de la pasión por el deporte.</span></li>
-        <li data-rv><small>06</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Live Entertainment</b><span>Música, espectáculos y entretenimiento para celebrar la pasión del Giro.</span></li>
-        <li data-rv><small>07</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 21v-2a5 5 0 0 1 10 0v2M14 21v-1.5a3.5 3.5 0 0 1 7 0V21"/></svg>Cycling Community</b><span>Conecta con miles de apasionados por el ciclismo y forma parte de una comunidad extraordinaria.</span></li>
-        <li data-rv><small>08</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M3 21v-6a4 4 0 0 1 8 0M13 21v-6a4 4 0 0 1 8 0M10 21v-3a2 2 0 0 1 4 0v3"/></svg>Family Experience</b><span>Una celebración para compartir con amigos, familia y nuevas generaciones.</span></li>
+        <li data-rv><small>01</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V3"/><path d="M4 4h14l-2 4 2 4H4"/></svg>La meta</b><span>El punto donde termina tu recorrido y empieza la celebración.</span></li>
+        <li data-rv><small>02</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="6"/><path d="M8.5 9.5 6 2h4l2 5 2-5h4l-2.5 7.5"/></svg>Tu llegada</b><span>Un espacio para celebrar tu logro y guardar el recuerdo del día.</span></li>
+        <li data-rv><small>03</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-6 9 6v11H3z"/><path d="M9 20v-6h6v6"/></svg>Zona de marcas</b><span>Conoce las novedades en bicicletas, equipo y accesorios.</span></li>
+        <li data-rv><small>04</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>Recuperación y bienestar</b><span>Hidrátate y recupera energía después de la ruta.</span></li>
+        <li data-rv><small>05</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M8 3v4M12 3v4M16 3v4"/></svg>Gastronomía</b><span>La feria gastronómica italiana, con platillos para compartir.</span></li>
+        <li data-rv><small>06</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Música en vivo</b><span>El escenario de GIROLAND, con música para celebrar.</span></li>
+        <li data-rv><small>07</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 21v-2a5 5 0 0 1 10 0v2M14 21v-1.5a3.5 3.5 0 0 1 7 0V21"/></svg>Comunidad ciclista</b><span>Punto de encuentro para clubes, equipos y amigos que rodaron juntos.</span></li>
+        <li data-rv><small>08</small><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M3 21v-6a4 4 0 0 1 8 0M13 21v-6a4 4 0 0 1 8 0M10 21v-3a2 2 0 0 1 4 0v3"/></svg>En familia</b><span>Actividades infantiles y un lugar para quienes vienen a acompañar.</span></li>
       </ul>
       <p class="photo-credit">Fotos: Giro d'Italia (RCS Sport), Unsplash (Margo Evardson, Ihnatsi Yfull) y Giro Ride Like a Pro México. Uso de vista previa.</p>
     </div>
@@ -449,15 +451,15 @@
   <section id="aficion" style="background:var(--soft)">
     <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
       <div class="head" data-rv>
-        <p class="eyebrow">03 · The Giro Community</p>
+        <p class="eyebrow">03 · La comunidad del Giro</p>
         <h2 class="display">El Giro se vive mejor cuando se comparte.</h2>
         <p class="lead">Hay experiencias que se disfrutan más cuando se viven juntos. Reúne a tu equipo, comparte la ruta, anima desde la meta y celebra cada momento. Porque el Giro d'Italia Ride Like a Pro México es mucho más que una carrera: es una pasión que nos conecta.</p>
       </div>
       <div class="crew">
-        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/6Ejwihv9dZHmkDaHvJ4j_270525-085044-1536x1024.jpg" alt="Dos ciclistas del Giro d'Italia abrazados al final de una etapa" loading="lazy"><div><small>01 · Your cycling crew</small><h3>La pasión se comparte.</h3><p>Reúne a tus amigos, prepara el desafío y escribe una historia que comienza en la línea de salida y se celebra juntos en la meta.</p></div></article>
-        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/FsuYPYpC8Ls1TN1WTaMN_250525-073752-1536x1024.jpg" alt="Un ciclista del Giro d'Italia abraza a su familia tras la llegada" loading="lazy"><div><small>02 · Family experience</small><h3>El Giro también es para ellos.</h3><p>Comparte la emoción con quienes siempre están contigo. Una experiencia para disfrutar en familia, dentro y fuera de la ruta.</p></div></article>
-        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/m8BbPFK5CWUNam6FRsys_240525-080950-1536x1024.jpg" alt="Niñas con pompones rosas animando el paso del Giro d'Italia" loading="lazy"><div><small>03 · Next generation</small><h3>La próxima generación del ciclismo.</h3><p>Acerca a los más jóvenes al mundo de la bicicleta y comparte con ellos la emoción, los valores y la pasión del deporte.</p></div></article>
-        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/sHpeLFisjSOsdOpUak8Q_180525-072241-1536x1024.jpg" alt="Ciclistas del Giro d'Italia se abrazan rodeados de aficionados y fotógrafos" loading="lazy"><div><small>04 · Share the experience</small><h3>Los grandes momentos se viven juntos.</h3><p>Conquista nuevos retos, acompaña a quien quieres y celebra cada kilómetro de esta experiencia.</p></div></article>
+        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/6Ejwihv9dZHmkDaHvJ4j_270525-085044-1536x1024.jpg" alt="Dos ciclistas del Giro d'Italia abrazados al final de una etapa" loading="lazy"><div><small>01 · Tu equipo ciclista</small><h3>La pasión se comparte.</h3><p>Reúne a tus amigos, prepara el desafío y escribe una historia que comienza en la línea de salida y se celebra juntos en la meta.</p></div></article>
+        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/FsuYPYpC8Ls1TN1WTaMN_250525-073752-1536x1024.jpg" alt="Un ciclista del Giro d'Italia abraza a su familia tras la llegada" loading="lazy"><div><small>02 · En familia</small><h3>El Giro también es para ellos.</h3><p>Comparte la emoción con quienes siempre están contigo. Una experiencia para disfrutar en familia, dentro y fuera de la ruta.</p></div></article>
+        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/m8BbPFK5CWUNam6FRsys_240525-080950-1536x1024.jpg" alt="Niñas con pompones rosas animando el paso del Giro d'Italia" loading="lazy"><div><small>03 · Nueva generación</small><h3>La próxima generación del ciclismo.</h3><p>Acerca a los más jóvenes al mundo de la bicicleta y comparte con ellos la emoción, los valores y la pasión del deporte.</p></div></article>
+        <article data-rv><img src="https://static2.giroditalia.it/wp-content/uploads/2025/05/sHpeLFisjSOsdOpUak8Q_180525-072241-1536x1024.jpg" alt="Ciclistas del Giro d'Italia se abrazan rodeados de aficionados y fotógrafos" loading="lazy"><div><small>04 · Comparte la experiencia</small><h3>Los grandes momentos se viven juntos.</h3><p>Conquista nuevos retos, acompaña a quien quieres y celebra cada kilómetro de esta experiencia.</p></div></article>
       </div>
       <div class="cheer" data-rv>
         <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
@@ -470,7 +472,7 @@
   <section id="distancias">
     <div class="wrap" style="display:flex;flex-direction:column;gap:44px">
       <div class="head" data-rv>
-        <p class="eyebrow">Choose your challenge</p>
+        <p class="eyebrow">Elige tu distancia</p>
         <h2 class="display">Dos distancias. Un mismo espíritu. Un solo Giro.</h2>
         <p class="lead">Dos maneras de vivir el Giro d'Italia Ride Like a Pro México. Elige tu desafío, conquista la ruta y descubre hasta dónde puedes llegar.</p>
       </div>
@@ -505,14 +507,14 @@
   <section id="merchandising" style="background:var(--soft)">
     <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
       <div class="head" data-rv>
-        <p class="eyebrow">Merchandising · Race kit oficial</p>
+        <p class="eyebrow">Kit oficial</p>
         <h2 class="display">Llévate algo más que kilómetros.</h2>
-        <p class="lead">Jersey oficial, musette, gorra, ánfora, calcetas y cuello multiusos de la edición mexicana de Ride Like a Pro.</p>
+        <p class="lead">El kit oficial de la edición mexicana incluye estas prendas y accesorios: jersey oficial, musette (bolsa de avituallamiento), gorra, ánfora, calcetas y cuello multiusos. Además, tu inscripción incluye los servicios y beneficios de la lista.</p>
       </div>
-      <figure class="kit-hero" data-rv><a href="img/kit/race-kit-oficial.jpg" target="_blank" rel="noopener" aria-label="Ver el race kit oficial en grande"><img src="img/kit/race-kit-oficial.jpg" width="2182" height="1228" alt="Race kit oficial: musette, gorra, jersey, ánfora, calcetas y cuello de Giro d'Italia Ride Like a Pro Gran Fondo México" loading="lazy"></a></figure>
+      <figure class="kit-hero" data-rv><a href="img/kit/race-kit-oficial.jpg" target="_blank" rel="noopener" aria-label="Ver el kit oficial en grande"><img src="img/kit/race-kit-oficial.jpg" width="2182" height="1228" alt="Kit oficial: musette, gorra, jersey, ánfora, calcetas y cuello de Giro d'Italia Ride Like a Pro Gran Fondo México" loading="lazy"></a></figure>
       <ul class="incl">
         <li data-rv><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Número y chip de cronometraje</li>
-        <li data-rv><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Medalla finisher</li>
+        <li data-rv><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Medalla del evento</li>
         <li data-rv><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Hidratación y apoyo en ruta</li>
         <li data-rv><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e83069" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Acceso a GIROLAND</li>
       </ul>
@@ -525,7 +527,7 @@
         <h2 class="display">Sé pro por un día.</h2>
         <p>Salida en el Zócalo, ruta con apoyo y una meta que se celebra como en Italia.</p>
       </div>
-      <a class="btn btn-lg btn-dark" href="https://www.entusmarcas.com/" target="_blank" rel="noopener" data-rv>Inscríbete
+      <a class="btn btn-lg btn-dark" href="#distancias" data-rv>Ver distancias
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
       </a>
     </div>
@@ -559,19 +561,19 @@
     <div class="wrap">
       <div class="head" data-rv>
         <p class="eyebrow">Resolvemos tus dudas</p>
-        <h2 class="display">Antes de dar el clic.</h2>
+        <h2 class="display">Preguntas frecuentes</h2>
         <p class="lead">¿No encuentras tu respuesta? Escríbenos a <a href="mailto:participantes@giro-mexico.com" style="font-weight:700">participantes@giro-mexico.com</a>.</p>
       </div>
       <div class="list">
         <details data-rv><summary>¿Cuándo y dónde es la salida?<span class="sign" aria-hidden="true"></span></summary><p>El domingo 25 de abril de 2027, en la esquina de la avenida 20 de Noviembre y el Zócalo, Centro Histórico de la Ciudad de México. La estación de Metro más cercana es Zócalo/Tenochtitlan (Línea 2). Los horarios de salida por distancia se publicarán con la ruta.</p></details>
-        <details data-rv><summary>¿Qué nivel necesito?<span class="sign" aria-hidden="true"></span></summary><p>Hay dos distancias: Medio Fondo de 60 km para ir por más y Gran Fondo de 120 km para la experiencia completa. Si buscas algo recreativo, el Piccolo Fondo se vive dentro de GIROLAND.</p></details>
+        <details data-rv><summary>¿Qué nivel necesito?<span class="sign" aria-hidden="true"></span></summary><p>Hay dos distancias, ambas con salida desde el Zócalo: el Medio Fondo de 60 km y el Gran Fondo de 120 km, que duplica el recorrido y exige más resistencia. La organización aún no ha publicado requisitos de nivel, desnivel ni tiempo límite; los daremos a conocer junto con la ruta. Si buscas algo recreativo, el Piccolo Fondo forma parte de GIROLAND.</p></details>
         <details data-rv><summary>¿Cuándo conoceré la ruta completa?<span class="sign" aria-hidden="true"></span></summary><p>La ruta, la altimetría y los puntos de hidratación se publicarán en la sección La ruta y se compartirán directamente con las personas registradas.</p></details>
         <details data-rv><summary>¿Qué es GIROLAND?<span class="sign" aria-hidden="true"></span></summary><p>Es la zona de hospitalidad. Al cruzar la meta, los ciclistas y acompañantes acceden al área recreativa oficial del Giro d'Italia, con feria gastronómica italiana, música en vivo, zona de exposición de marcas, actividades infantiles y la ceremonia de premiación.</p></details>
-        <details data-rv><summary>¿Qué incluye mi kit?<span class="sign" aria-hidden="true"></span></summary><p>El race kit oficial incluye jersey, musette, gorra de ciclismo, calcetas, cuello multiusos y ánfora, además de número con chip de cronometraje, medalla finisher, hidratación y apoyo en ruta, y acceso a GIROLAND.</p></details>
-        <details data-rv><summary>¿Dónde recojo mi kit?<span class="sign" aria-hidden="true"></span></summary><p>Te enviaremos los detalles de entrega de kit cuando se acerque la fecha.</p></details>
+        <details data-rv><summary>¿Qué incluye mi kit?<span class="sign" aria-hidden="true"></span></summary><p>El kit oficial incluye jersey, musette, gorra de ciclismo, calcetas, cuello multiusos y ánfora. Con tu inscripción también recibes número con chip de cronometraje, medalla del evento, hidratación y apoyo en ruta, y acceso a GIROLAND.</p></details>
+        <details data-rv><summary>¿Dónde recojo mi kit?<span class="sign" aria-hidden="true"></span></summary><p>Te enviaremos la fecha, horario y sede para recoger tu kit cuando se acerque el evento.</p></details>
         <details data-rv><summary>¿Puedo registrar a mi club o equipo?<span class="sign" aria-hidden="true"></span></summary><p>Sí. Escríbenos a clubes@giro-mexico.com con el nombre del club, el capitán y el número estimado de ciclistas, y te ayudamos a organizar a tu equipo.</p></details>
         <details data-rv><summary>¿Y si soy menor de edad?<span class="sign" aria-hidden="true"></span></summary><p>El registro requiere confirmar mayoría de edad. Si necesitas información para un menor, escríbenos a participantes@giro-mexico.com.</p></details>
-        <details data-rv><summary>¿Qué pasa si después no puedo asistir?<span class="sign" aria-hidden="true"></span></summary><p>Las opciones disponibles se indican en el reglamento y en Entusmarcas, la boletera oficial. Si tienes un caso particular, escríbenos y te orientamos.</p></details>
+        <details data-rv><summary>¿Qué pasa si después no puedo asistir?<span class="sign" aria-hidden="true"></span></summary><p>Las políticas de cambios, cancelaciones y reembolsos todavía están pendientes de confirmar; se publicarán en el reglamento y en Entusmarcas. Si tienes un caso particular, escríbenos a participantes@giro-mexico.com.</p></details>
       </div>
     </div>
   </section>
@@ -588,7 +590,7 @@
           <div><small>Salida oficial</small><strong>Zócalo de la Ciudad de México</strong><span>Centro Histórico · Acceso por Av. 20 de Noviembre</span></div>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%2020%20de%20Noviembre%20y%20Z%C3%B3calo%2C%20Centro%20Hist%C3%B3rico%2C%20CDMX" target="_blank" rel="noopener">Cómo llegar <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
         </div>
-        <a class="btn final-cta" href="https://www.entusmarcas.com/" target="_blank" rel="noopener" data-rv>Inscríbete y vive el Giro <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn final-cta" href="#distancias" data-rv>Ver distancias <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
         <p class="photo-credit">Foto: Zócalo, CDMX · Luis Andrés Villalón Vega / Unsplash · Portada: Giro d'Italia (RCS Sport), uso de vista previa</p>
       </div>
     </div>
@@ -598,7 +600,7 @@
 <footer class="site">
   <div class="wrap">
     <div class="flogo"><img src="brand/logo-oficial-blanco-sm.png" width="440" height="309" alt="Giro d'Italia Ride Like a Pro Gran Fondo México"><p style="margin:12px 0 0">25 de abril de 2027 · Zócalo, CDMX</p></div>
-    <div><h3>El evento</h3><ul><li><a href="index.html#experiencia">La experiencia</a></li><li><a href="index.html#distancias">Distancias</a></li><li><a href="https://www.entusmarcas.com/" target="_blank" rel="noopener">Inscripciones</a></li><li><a href="index.html#giroland">GIROLAND</a></li></ul></div>
+    <div><h3>El evento</h3><ul><li><a href="index.html#experiencia">La experiencia</a></li><li><a href="index.html#distancias">Distancias</a></li><li><a href="index.html#como">Cómo inscribirte</a></li><li><a href="index.html#giroland">GIROLAND</a></li></ul></div>
     <div><h3>El Giro</h3><ul><li><a href="historia.html">Historia</a></li><li><a href="gaceta.html">La Gazzetta</a></li><li><a href="index.html#dudas">Preguntas frecuentes</a></li></ul></div>
     <div><h3>Contacto</h3><ul><li><a href="mailto:participantes@giro-mexico.com">participantes@giro-mexico.com</a></li><li><a href="mailto:clubes@giro-mexico.com">clubes@giro-mexico.com</a></li></ul></div>
     <div><h3>Síguenos</h3><div class="social"><a href="https://www.facebook.com/profile.php?id=100078062513721" target="_blank" rel="noopener" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a></div></div>
@@ -621,13 +623,20 @@
     });
   })();
   document.querySelectorAll('.discover[data-tab]').forEach(function (a) {
-    a.addEventListener('click', function () { var t = document.querySelectorAll('.tabs [role="tab"]')[+a.getAttribute('data-tab')]; if (t) t.click(); });
+    a.addEventListener('click', function (e) {
+      var t = document.querySelectorAll('.tabs [role="tab"]')[+a.getAttribute('data-tab')];
+      if (!t) return;
+      e.preventDefault(); t.click();
+      document.querySelector('.tabs').scrollIntoView({ behavior: window.__reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      if (history.replaceState) history.replaceState(null, '', '#ruta');
+    });
   });
   // Avance de La Gazzetta (3 notas más recientes)
   gacetaCargar(function (list) {
     var box = document.getElementById('newsTeaser');
     box.innerHTML = list.slice(0, 3).map(function (n) {
-      return '<a href="gaceta.html" data-rv>' +
+      var ext = gacetaEsExterna(n.url);
+      return '<a href="' + (ext ? gacetaEsc(n.url) : 'gaceta.html#' + gacetaId(n)) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + ' data-rv>' +
         '<span class="k">' + gacetaEsc(n.seccion) + '</span><h3>' + gacetaEsc(n.titulo) + '</h3><time datetime="' + gacetaEsc(n.fecha) + '">' + gacetaFecha(n.fecha) + '</time></a>';
     }).join('');
     window.__reveal(box);

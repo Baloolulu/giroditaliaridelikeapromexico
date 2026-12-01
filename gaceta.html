@@ -49,11 +49,11 @@
     <nav class="main" id="nav" aria-label="Principal">
       <a class="link" href="index.html#experiencia">La experiencia</a>
       <a class="link" href="index.html#distancias">Distancias</a>
-      <a class="link" href="index.html#merchandising">Merchandising</a>
+      <a class="link" href="index.html#merchandising">Kit oficial</a>
       <a class="link" href="historia.html">Historia</a>
       <a class="link" href="gaceta.html" aria-current="page">La Gazzetta</a>
-      <a class="link" href="index.html#dudas">Dudas</a>
-      <a class="btn" href="https://www.entusmarcas.com/" target="_blank" rel="noopener">Registrarme</a>
+      <a class="link" href="index.html#dudas">Preguntas frecuentes</a>
+      <a class="btn" href="index.html#distancias">Ver distancias</a>
     </nav>
   </div>
 </header>
@@ -81,7 +81,7 @@
 <footer class="site">
   <div class="wrap">
     <div class="flogo"><img src="brand/logo-oficial-blanco-sm.png" width="440" height="309" alt="Giro d'Italia Ride Like a Pro Gran Fondo México"><p style="margin:12px 0 0">25 de abril de 2027 · Zócalo, CDMX</p></div>
-    <div><h3>El evento</h3><ul><li><a href="index.html#experiencia">La experiencia</a></li><li><a href="index.html#distancias">Distancias</a></li><li><a href="https://www.entusmarcas.com/" target="_blank" rel="noopener">Inscripciones</a></li><li><a href="index.html#giroland">GIROLAND</a></li></ul></div>
+    <div><h3>El evento</h3><ul><li><a href="index.html#experiencia">La experiencia</a></li><li><a href="index.html#distancias">Distancias</a></li><li><a href="index.html#como">Cómo inscribirte</a></li><li><a href="index.html#giroland">GIROLAND</a></li></ul></div>
     <div><h3>El Giro</h3><ul><li><a href="historia.html">Historia</a></li><li><a href="gaceta.html">La Gazzetta</a></li><li><a href="index.html#dudas">Preguntas frecuentes</a></li></ul></div>
     <div><h3>Contacto</h3><ul><li><a href="mailto:participantes@giro-mexico.com">participantes@giro-mexico.com</a></li><li><a href="mailto:clubes@giro-mexico.com">clubes@giro-mexico.com</a></li></ul></div>
     <div><h3>Síguenos</h3><div class="social"><a href="https://www.facebook.com/profile.php?id=100078062513721" target="_blank" rel="noopener" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a></div></div>
@@ -104,7 +104,7 @@
     }
     function pie(n) {
       return '<footer><span>' + gacetaFecha(n.fecha) + (n.fuente ? ' · ' + gacetaEsc(n.fuente) : '') + '</span>' +
-        (n.url ? link(n, gacetaEsExterna(n.url) ? 'Leer nota completa' : 'Ver más') : '') + '</footer>';
+        (n.url ? link(n, gacetaEsExterna(n.url) ? 'Leer nota completa' : (/#distancias$/.test(n.url) ? 'Ver distancias del evento' : 'Ver más')) : '') + '</footer>';
     }
     function pinta() {
       var lista = notas.filter(function (n) { return actual === TODAS || n.seccion === actual; });
@@ -113,16 +113,24 @@
       var idx = lista.findIndex(function (n) { return /^s[ií]/i.test(n.destacada || ''); });
       if (idx < 0) idx = 0;
       var p = lista[idx], resto = lista.filter(function (_, i) { return i !== idx; });
-      front.innerHTML = '<article class="front">' +
+      front.innerHTML = '<article class="front" id="' + gacetaId(p) + '">' +
         (p.imagen ? '<a class="img" href="' + gacetaEsc(p.url || '#') + '"><img src="' + gacetaEsc(p.imagen) + '" alt=""></a>' : '<div class="img" style="display:flex;align-items:center;justify-content:center"><img src="brand/logo-oficial-blanco.png" alt="" style="width:auto;height:70%;object-fit:contain"></div>') +
         '<div style="display:flex;flex-direction:column"><span class="gz-kicker">Primera plana · ' + gacetaEsc(p.seccion) + '</span>' +
         '<h2 class="gz-h">' + link(p, gacetaEsc(p.titulo)) + '</h2><p>' + gacetaEsc(p.resumen) + '</p>' + pie(p) + '</div></article>';
       grid.innerHTML = resto.map(function (n, i) {
         var cover = n.imagen ? '<div class="cover"><img src="' + gacetaEsc(n.imagen) + '" alt=""></div>'
-          : '<div class="cover' + (i % 2 ? ' m' : '') + '"><span style="position:relative">' + gacetaEsc(n.seccion) + '</span></div>';
-        return '<article data-rv>' + cover + '<span class="gz-kicker">' + gacetaEsc(n.seccion) + '</span><h3 class="gz-h">' + link(n, gacetaEsc(n.titulo)) + '</h3><p>' + gacetaEsc(n.resumen) + '</p>' + pie(n) + '</article>';
+          : '<div class="cover' + (i % 2 ? ' m' : '') + '" aria-hidden="true"><span style="position:relative">' + gacetaEsc(n.seccion) + '</span></div>';
+        return '<article id="' + gacetaId(n) + '" data-rv>' + cover + '<span class="gz-kicker">' + gacetaEsc(n.seccion) + '</span><h3 class="gz-h">' + link(n, gacetaEsc(n.titulo)) + '</h3><p>' + gacetaEsc(n.resumen) + '</p>' + pie(n) + '</article>';
       }).join('');
       window.__reveal(grid);
+      irAlAncla();
+    }
+    function irAlAncla() {
+      var id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
+      var el = document.getElementById(id); if (!el) return;
+      el.classList.add('in'); el.querySelectorAll('[data-rv],.rv').forEach(function (x) { x.classList.add('in'); });
+      el.style.outline = '3px solid var(--gz-mag)'; el.style.outlineOffset = '4px';
+      setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 60);
     }
     gacetaCargar(function (list) {
       notas = list;
